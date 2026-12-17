@@ -7,116 +7,57 @@
 > *I'm passionate about creating modern, responsive and user-friendly web applications.*  
 > *I enjoy turning ideas into real projects by combining beautiful designs with clean and efficient code.* 👩🏻‍💻✨
 
-</div>
-
 ---
 
 ## 🌷 About Me
 
-- 🩷 **Full Stack Web Developer**
-- 🎨 **Interested in UI/UX & Web Design**
-- 🐍 **Python Developer**
-- 📚 **Always learning new technologies**
-- 🚀 **Building projects to improve my skills every day**
+🩷 **Full Stack Web Developer** • 🎨 **Interested in UI/UX & Web Design** • 🐍 **Python Developer**  
+📚 **Always learning new technologies** • 🚀 **Building projects to improve my skills every day**
 
 ---
 
 ## 🚀 Tech Stack
 
+<div align="center">
 <table>
   <tr>
-    <th>🌐 Frontend &#8195;&#8195;&#8195;</th>
-    <th>⚙️ Backend &#8195;&#8195;&#8195;</th>
-    <th>🎨 Design &#8195;&#8195;&#8195;</th>
+    <th align="center">🌐 Frontend</th>
+    <th align="center">⚙️ Backend</th>
+    <th align="center">🎨 Design</th>
   </tr>
   <tr>
-    <td valign="top">
+    <td align="center" valign="top">
       <br/>
-      <img src="https://img.shields.io/badge/HTML5-FF69B4?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" /> &#8195;&#8195;<br/><br/>
+      <img src="https://img.shields.io/badge/HTML5-FF69B4?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" /><br/><br/>
       <img src="https://img.shields.io/badge/CSS3-FF85C0?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" /><br/><br/>
       <img src="https://img.shields.io/badge/SCSS-DB7093?style=for-the-badge&logo=sass&logoColor=white" alt="SCSS" /><br/><br/>
       <img src="https://img.shields.io/badge/JavaScript-FF1493?style=for-the-badge&logo=javascript&logoColor=white" alt="JavaScript" />
       <br/><br/>
     </td>
-    <td valign="top">
+    <td align="center" valign="top">
       <br/>
-      <img src="https://img.shields.io/badge/Python-C71585?style=for-the-badge&logo=python&logoColor=white" alt="Python" /> &#8195;&#8195;<br/><br/>
+      <img src="https://img.shields.io/badge/Python-C71585?style=for-the-badge&logo=python&logoColor=white" alt="Python" /><br/><br/>
       <img src="https://img.shields.io/badge/C-E75480?style=for-the-badge&logo=c&logoColor=white" alt="C" /><br/><br/>
       <img src="https://img.shields.io/badge/Django-F472B6?style=for-the-badge&logo=django&logoColor=white" alt="Django" /><br/><br/>
       <img src="https://img.shields.io/badge/REST%20API-EC4899?style=for-the-badge&logo=fastapi&logoColor=white" alt="REST API" />
       <br/><br/>
     </td>
-    <td valign="top">
+    <td align="center" valign="top">
       <br/>
-      <img src="https://img.shields.io/badge/Figma-FF5CA8?style=for-the-badge&logo=figma&logoColor=white" alt="Figma" /> &#8195;&#8195;<br/><br/>
+      <img src="https://img.shields.io/badge/Figma-FF5CA8?style=for-the-badge&logo=figma&logoColor=white" alt="Figma" /><br/><br/>
       <img src="https://img.shields.io/badge/Responsive%20Design-F9A8D4?style=for-the-badge&logo=css3&logoColor=1F1F1F" alt="Responsive Design" /><br/><br/>
       <img src="https://img.shields.io/badge/UI%2FUX%20Design-BE185D?style=for-the-badge&logo=figma&logoColor=white" alt="UI/UX Design" />
       <br/><br/>
     </td>
   </tr>
 </table>
+</div>
+
 ---
 
 ## 🛠 Tools
 
-<p align="left">
+<p align="center">
   <img src="https://img.shields.io/badge/GIT-FF69B4?style=for-the-badge&logo=git&logoColor=white" />
   <img src="https://img.shields.io/badge/GITHUB-DB2777?style=for-the-badge&logo=github&logoColor=white" />
-  <img src="https://img.shields.io/badge/VS%20CODE-F472B6?style=for-the-badge&logo=visualstudiocode&logoColor=white" />
-  <img src="https://img.shields.io/badge/DOCKER%20(LEARNING)-EC4899?style=for-the-badge&logo=docker&logoColor=white" />
-  <img src="https://img.shields.io/badge/KALI%20LINUX-9D174D?style=for-the-badge&logo=kalilinux&logoColor=white" />
-</p>
-
----
-
-## 🌸 Currently Learning
-
-<table width="100%">
-  <tr>
-    <th width="50%">💻 Backend & Architecture</th>
-    <th width="50%">🤖 Data & AI</th>
-  </tr>
-  <tr>
-    <td valign="top">
-      <ul>
-        <li>🌸 <b>Advanced Django</b></li>
-        <li>🌸 <b>SQL</b></li>
-        <li>🌸 <b>Docker</b></li>
-        <li>🌸 <b>Software Architecture</b></li>
-      </ul>
-    </td>
-    <td valign="top">
-      <ul>
-        <li>🌸 <b>Data science</b></li>
-        <li>🌸 <b>Artificial Intelligence</b></li>
-      </ul>
-    </td>
-  </tr>
-</table>
-
----
-
-## 🌍 Let's Connect to me
-
-<table width="100%">
-  <tr>
-    <td>🌝 <b>My Portfoilo</b></td>
-    <td><a href="https://www.qalandarova.uz/">https://www.qalandarova.uz/</a></td>
-  </tr>
-  <tr>
-    <td>🌷 <b>My Digital Card</b></td>
-    <td><a href="https://madinaqalandarova.github.io/CARD/">https://madinaqalandarova.github.io/CARD/</a></td>
-  </tr>
-  <tr>
-    <td>🐋 <b>LinkedIn</b></td>
-    <td><a href="https://www.linkedin.com/in/madina-qalandarova-488776432/?isSelfProfile=true">https://www.linkedin.com/in/madina-qalandarova-488776432/?isSelfProfile=true</a></td>
-  </tr>
-  <tr>
-    <td>📧 <b>My Email</b></td>
-    <td><a href="mailto:qalandarovam20@gmail.com">qalandarovam20@gmail.com</a></td>
-  </tr>
-  <tr>
-    <td>🚀 <b>Real Project</b></td>
-    <td><a href="https://uzbekistan-y1yg.vercel.app">https://uzbekistan-y1yg.vercel.app</a></td>
-  </tr>
-</table>
+  <img src="
