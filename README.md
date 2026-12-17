@@ -100,31 +100,30 @@
 </div>
 
 ---
-
-## 🌍 Let's Connect to me
+## 🌸 Let's Connect to me
 
 <div align="center">
 
 <table>
   <tr>
-    <td>🌝 <b>My Portfoilo</b></td>
-    <td><a href="https://www.qalandarova.uz/">https://www.qalandarova.uz/</a></td>
+    <td><img src="https://img.shields.io/badge/Portfolio-FF69B4?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></td>
+    <td><a href="https://www.qalandarova.uz/">https://www.qalandarova.uz/</a> 🩷</td>
   </tr>
   <tr>
-    <td>🌷 <b>My Digital Card</b></td>
-    <td><a href="https://madinaqalandarova.github.io/CARD/">https://madinaqalandarova.github.io/CARD/</a></td>
+    <td><img src="https://img.shields.io/badge/Digital%20Card-FF85C0?style=for-the-badge&logo=contactlesspayment&logoColor=white" alt="Digital Card" /></td>
+    <td><a href="https://madinaqalandarova.github.io/CARD/">https://madinaqalandarova.github.io/CARD/</a> 🌷</td>
   </tr>
   <tr>
-    <td>🐋 <b>LinkedIn</b></td>
-    <td><a href="https://www.linkedin.com/in/madina-qalandarova-488776432/?isSelfProfile=true">https://www.linkedin.com/in/madina-qalandarova-488776432/?isSelfProfile=true</a></td>
+    <td><img src="https://img.shields.io/badge/LinkedIn-DB2777?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></td>
+    <td><a href="https://www.linkedin.com/in/madina-qalandarova-488776432/?isSelfProfile=true">https://www.linkedin.com/in/madina-qalandarova-488776432/?isSelfProfile=true</a> 🎀</td>
   </tr>
   <tr>
-    <td>📧 <b>My Email</b></td>
-    <td><a href="mailto:qalandarovam20@gmail.com">qalandarovam20@gmail.com</a></td>
+    <td><img src="https://img.shields.io/badge/Email-EC4899?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></td>
+    <td><a href="mailto:qalandarovam20@gmail.com">qalandarovam20@gmail.com</a> 💌</td>
   </tr>
   <tr>
-    <td>🚀 <b>Real Project</b></td>
-    <td><a href="https://uzbekistan-y1yg.vercel.app">https://uzbekistan-y1yg.vercel.app</a></td>
+    <td><img src="https://img.shields.io/badge/Real%20Project-F472B6?style=for-the-badge&logo=vercel&logoColor=white" alt="Real Project" /></td>
+    <td><a href="https://uzbekistan-y1yg.vercel.app">https://uzbekistan-y1yg.vercel.app</a> 🌸</td>
   </tr>
 </table>
 
