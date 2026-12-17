@@ -23,16 +23,16 @@
 
 ## 🚀 Tech Stack
 
-<table width="100%">
+<table>
   <tr>
-    <th width="33%">🌐 Frontend</th>
-    <th width="33%">⚙️ Backend</th>
-    <th width="34%">🎨 Design</th>
+    <th>🌐 Frontend &#8195;&#8195;&#8195;</th>
+    <th>⚙️ Backend &#8195;&#8195;&#8195;</th>
+    <th>🎨 Design &#8195;&#8195;&#8195;</th>
   </tr>
   <tr>
     <td valign="top">
       <br/>
-      <img src="https://img.shields.io/badge/HTML5-FF69B4?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" /><br/><br/>
+      <img src="https://img.shields.io/badge/HTML5-FF69B4?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" /> &#8195;&#8195;<br/><br/>
       <img src="https://img.shields.io/badge/CSS3-FF85C0?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" /><br/><br/>
       <img src="https://img.shields.io/badge/SCSS-DB7093?style=for-the-badge&logo=sass&logoColor=white" alt="SCSS" /><br/><br/>
       <img src="https://img.shields.io/badge/JavaScript-FF1493?style=for-the-badge&logo=javascript&logoColor=white" alt="JavaScript" />
@@ -40,7 +40,7 @@
     </td>
     <td valign="top">
       <br/>
-      <img src="https://img.shields.io/badge/Python-C71585?style=for-the-badge&logo=python&logoColor=white" alt="Python" /><br/><br/>
+      <img src="https://img.shields.io/badge/Python-C71585?style=for-the-badge&logo=python&logoColor=white" alt="Python" /> &#8195;&#8195;<br/><br/>
       <img src="https://img.shields.io/badge/C-E75480?style=for-the-badge&logo=c&logoColor=white" alt="C" /><br/><br/>
       <img src="https://img.shields.io/badge/Django-F472B6?style=for-the-badge&logo=django&logoColor=white" alt="Django" /><br/><br/>
       <img src="https://img.shields.io/badge/REST%20API-EC4899?style=for-the-badge&logo=fastapi&logoColor=white" alt="REST API" />
@@ -48,14 +48,13 @@
     </td>
     <td valign="top">
       <br/>
-      <img src="https://img.shields.io/badge/Figma-FF5CA8?style=for-the-badge&logo=figma&logoColor=white" alt="Figma" /><br/><br/>
+      <img src="https://img.shields.io/badge/Figma-FF5CA8?style=for-the-badge&logo=figma&logoColor=white" alt="Figma" /> &#8195;&#8195;<br/><br/>
       <img src="https://img.shields.io/badge/Responsive%20Design-F9A8D4?style=for-the-badge&logo=css3&logoColor=1F1F1F" alt="Responsive Design" /><br/><br/>
       <img src="https://img.shields.io/badge/UI%2FUX%20Design-BE185D?style=for-the-badge&logo=figma&logoColor=white" alt="UI/UX Design" />
       <br/><br/>
     </td>
   </tr>
 </table>
-
 ---
 
 ## 🛠 Tools
