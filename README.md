@@ -1,5 +1,3 @@
-<div align="center">
-
 # 🌸 Hi, I'm Qalandarova Madina
 
 ### 💻 Full Stack Web Developer • 🎨 UI Designer • 🚀 Python Developer
@@ -11,14 +9,18 @@
 
 ## 🌷 About Me
 
-🩷 **Full Stack Web Developer** • 🎨 **Interested in UI/UX & Web Design** • 🐍 **Python Developer**  
-📚 **Always learning new technologies** • 🚀 **Building projects to improve my skills every day**
+- 🩷 **Full Stack Web Developer**
+- 🎨 **Interested in UI/UX & Web Design**
+- 🐍 **Python Developer**
+- 📚 **Always learning new technologies**
+- 🚀 **Building projects to improve my skills every day**
 
 ---
 
 ## 🚀 Tech Stack
 
 <div align="center">
+
 <table>
   <tr>
     <th align="center">🌐 Frontend</th>
@@ -51,13 +53,16 @@
     </td>
   </tr>
 </table>
+
 </div>
 
 ---
 
 ## 🛠 Tools
 
-<p align="center">
+<p align="left">
   <img src="https://img.shields.io/badge/GIT-FF69B4?style=for-the-badge&logo=git&logoColor=white" />
   <img src="https://img.shields.io/badge/GITHUB-DB2777?style=for-the-badge&logo=github&logoColor=white" />
+  <img src="https://img.shields.io/badge/VS%20CODE-F472B6?style=for-the-badge&logo=visualstudiocode&logoColor=white" />
+  <img src="https://img.shields.io/badge/DOCKER%20(LEARNING)-EC4899?style=for-the-badge&logo=docker&logoColor=white" />
   <img src="
