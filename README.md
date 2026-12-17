@@ -65,4 +65,67 @@
   <img src="https://img.shields.io/badge/GITHUB-DB2777?style=for-the-badge&logo=github&logoColor=white" />
   <img src="https://img.shields.io/badge/VS%20CODE-F472B6?style=for-the-badge&logo=visualstudiocode&logoColor=white" />
   <img src="https://img.shields.io/badge/DOCKER%20(LEARNING)-EC4899?style=for-the-badge&logo=docker&logoColor=white" />
-  <img src="
+  <img src="https://img.shields.io/badge/KALI%20LINUX-9D174D?style=for-the-badge&logo=kalilinux&logoColor=white" />
+</p>
+
+---
+
+## 🌸 Currently Learning
+
+<div align="center">
+
+<table>
+  <tr>
+    <th align="center">💻 Backend & Architecture</th>
+    <th align="center">🤖 Data & AI</th>
+  </tr>
+  <tr>
+    <td align="left" valign="top">
+      <br/>
+      &nbsp;&nbsp;🌸 <b>Advanced Django</b>&nbsp;&nbsp;<br/>
+      &nbsp;&nbsp;🌸 <b>SQL</b>&nbsp;&nbsp;<br/>
+      &nbsp;&nbsp;🌸 <b>Docker</b>&nbsp;&nbsp;<br/>
+      &nbsp;&nbsp;🌸 <b>Software Architecture</b>&nbsp;&nbsp;
+      <br/><br/>
+    </td>
+    <td align="left" valign="top">
+      <br/>
+      &nbsp;&nbsp;🌸 <b>Data science</b>&nbsp;&nbsp;<br/>
+      &nbsp;&nbsp;🌸 <b>Artificial Intelligence</b>&nbsp;&nbsp;
+      <br/><br/>
+    </td>
+  </tr>
+</table>
+
+</div>
+
+---
+
+## 🌍 Let's Connect to me
+
+<div align="center">
+
+<table>
+  <tr>
+    <td>🌝 <b>My Portfoilo</b></td>
+    <td><a href="https://www.qalandarova.uz/">https://www.qalandarova.uz/</a></td>
+  </tr>
+  <tr>
+    <td>🌷 <b>My Digital Card</b></td>
+    <td><a href="https://madinaqalandarova.github.io/CARD/">https://madinaqalandarova.github.io/CARD/</a></td>
+  </tr>
+  <tr>
+    <td>🐋 <b>LinkedIn</b></td>
+    <td><a href="https://www.linkedin.com/in/madina-qalandarova-488776432/?isSelfProfile=true">https://www.linkedin.com/in/madina-qalandarova-488776432/?isSelfProfile=true</a></td>
+  </tr>
+  <tr>
+    <td>📧 <b>My Email</b></td>
+    <td><a href="mailto:qalandarovam20@gmail.com">qalandarovam20@gmail.com</a></td>
+  </tr>
+  <tr>
+    <td>🚀 <b>Real Project</b></td>
+    <td><a href="https://uzbekistan-y1yg.vercel.app">https://uzbekistan-y1yg.vercel.app</a></td>
+  </tr>
+</table>
+
+</div>
